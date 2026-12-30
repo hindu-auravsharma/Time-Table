@@ -12,7 +12,7 @@ A clean and structured school timetable webpage created using HTML and CSS. Orig
 - CSS3
 
 ## Live Demo
-View the live timetable here: [School Timetable Live](https://your-github-pages-link.com)
+View the live timetable here:  https://hindu-auravsharma.github.io/Time-Table/
 
 ## How to Run Locally
 1. Download or clone this repository.
